@@ -4,9 +4,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   filters.forEach((filter) => {
     filter.addEventListener("click", () => {
-      // Remove classe ativa de todos e adiciona no clicado
-      filters.forEach((btn) => btn.classList.remove("active"));
-      filter.classList.add("active");
+      filters.forEach((btn) => {
+        btn.classList.toggle("active", btn === filter);
+        btn.setAttribute("aria-pressed", String(btn === filter));
+      });
 
       const category = filter.getAttribute("data-filter");
 

@@ -4,6 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfólio de Alessandro Coran Filho, desenvolvedor back-end em formação: projetos, habilidades técnicas e contato.">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/x-icon" href="/imagens/favicon.svg">
   <title>Portfólio Alessandro Coran Filho</title>
@@ -33,10 +35,9 @@
           <b> HTML | CSS | JAVASCRIPT | JAVA | SPRING BOOT | JAVAFX | GIT | GITHUB </b>
         </p>
         <p class="descricao">
-          Estudo programação há cinco anos, comecei com <b>HTML, CSS e JavaScript</b> para
-          compreender os fundamentos. Ao mergulhar em diferentes tecnologias, acabei
-          conhecendo o <b>Java</b> e, desde
-          então, tornou-se minha principal linguagem de atuação.
+          Estudo programação há cinco anos. Comecei com <b>HTML, CSS e JavaScript</b> para
+          compreender os fundamentos e, ao mergulhar em diferentes tecnologias, conheci o
+          <b>Java</b> — que, desde então, se tornou minha principal linguagem.
         </p>
         <div class="botoes-hero">
           <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
@@ -44,7 +45,8 @@
         </div>
       </div>
       <div class="img-container">
-        <img class="perfil" src="/imagens/FotoPerfil.webp" alt="Foto de perfil">
+        <img class="perfil" src="/imagens/FotoPerfil.png" alt="Foto de perfil de Alessandro Coran Filho" width="300"
+          height="300">
       </div>
     </div>
   </section>
@@ -53,9 +55,9 @@
     <h2 class="section-title">Projetos</h2>
 
     <div class="filtros-container">
-      <button class="filter-btn active" data-filter="todos">Todos</button>
-      <button class="filter-btn" data-filter="frontend">Front-end</button>
-      <button class="filter-btn" data-filter="backend">Back-end</button>
+      <button class="filter-btn active" data-filter="todos" aria-pressed="true">Todos</button>
+      <button class="filter-btn" data-filter="frontend" aria-pressed="false">Front-end</button>
+      <button class="filter-btn" data-filter="backend" aria-pressed="false">Back-end</button>
     </div>
 
     <div class="projeto-grid" id="projeto-grid">
@@ -69,8 +71,8 @@
             <li>JS</li>
           </ul>
         </div>
-        <a target="_blank" href="https://audi-motors.vercel.app/" class="card-link">Visitar Site →</a>
-        <a target="_blank" href="https://github.com/AlessandroCoranFilho123/Audi_Motors" class="card-link">Visitar
+        <a target="_blank" rel="noopener noreferrer" href="https://audi-motors.vercel.app/" class="card-link">Visitar Site →</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://github.com/AlessandroCoranFilho123/Audi_Motors" class="card-link">Visitar
           GitHub →</a>
       </div>
 
@@ -85,8 +87,8 @@
             <li>JS</li>
           </ul>
         </div>
-        <a target="_blank" href="https://calculadora-ten-gules.vercel.app/" class="card-link">Visitar Site →</a>
-        <a target="_blank" href="https://github.com/AlessandroCoranFilho123/Calculadora" class="card-link">Visitar
+        <a target="_blank" rel="noopener noreferrer" href="https://calculadora-ten-gules.vercel.app/" class="card-link">Visitar Site →</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://github.com/AlessandroCoranFilho123/Calculadora" class="card-link">Visitar
           GitHub →</a>
       </div>
 
@@ -99,37 +101,39 @@
             <li>CSS</li>
           </ul>
         </div>
-        <a target="_blank" href="https://adventure-kitty.vercel.app/" class="card-link">Visitar Site →</a>
-        <a target="_blank" href="https://github.com/AlessandroCoranFilho123/Adventure_Kitty" class="card-link">Visitar
+        <a target="_blank" rel="noopener noreferrer" href="https://adventure-kitty.vercel.app/" class="card-link">Visitar Site →</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://github.com/AlessandroCoranFilho123/Adventure_Kitty" class="card-link">Visitar
           GitHub →</a>
       </div>
 
       <div class="projeto-card" data-category="frontend">
         <div class="card-content">
           <h3>Página de login</h3>
-          <p>Site de login com interface de autenticação moderna, responsiva e intuitiva.</p>
+          <p>Página de autenticação com efeito glassmorphism, responsiva e construída com HTML e CSS puro.</p>
           <ul class="tags">
             <li>HTML</li>
             <li>CSS</li>
           </ul>
         </div>
-        <a target="_blank" href="https://login-lovat-iota.vercel.app/" class="card-link">Visitar Site →</a>
-        <a target="_blank" href="https://github.com/AlessandroCoranFilho123/Login" class="card-link">Visitar GitHub
-          →</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://login-lovat-iota.vercel.app/"
+          class="card-link">Visitar Site →</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://github.com/AlessandroCoranFilho123/login-page"
+          class="card-link">Visitar GitHub →</a>
       </div>
 
       <div class="projeto-card" data-category="frontend">
         <div class="card-content">
           <h3>Clima</h3>
-          <p>Site que consome APIs externas para exibir localização, temperatura, umidade e vento, com interface responsiva.</p>
+          <p>Site que consome APIs externas para exibir localização, temperatura, umidade e vento, com interface
+            responsiva.</p>
           <ul class="tags">
             <li>HTML</li>
             <li>CSS</li>
             <li>JS</li>
           </ul>
         </div>
-        <a target="_blank" href="https://clima-blue-two.vercel.app/" class="card-link">Visitar Site →</a>
-        <a target="_blank" href="https://github.com/AlessandroCoranFilho123/Clima" class="card-link">Visitar GitHub
+        <a target="_blank" rel="noopener noreferrer" href="https://clima-blue-two.vercel.app/" class="card-link">Visitar Site →</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://github.com/AlessandroCoranFilho123/Clima" class="card-link">Visitar GitHub
           →</a>
       </div>
 
@@ -148,22 +152,8 @@
             <li>JPACKAGE</li>
           </ul>
         </div>
-        <a target="_blank" href="https://github.com/AlessandroCoranFilho123/smart-finance" class="card-link">Visitar
-          GitHub
-          →</a>
-      </div>
-
-      <div class="projeto-card" data-category="backend">
-        <div class="card-content">
-          <h3>Conversor</h3>
-          <p>Conversor e calculadora de bases (Bin, Dec, Hex) em Java puro, direto ao ponto e via terminal.</p>
-          <ul class="tags">
-            <li>JAVA</li>
-          </ul>
-        </div>
-        <a target="_blank" href="https://github.com/AlessandroCoranFilho123/conversor" class="card-link">Visitar
-          GitHub
-          →</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://github.com/AlessandroCoranFilho123/smart-finance"
+          class="card-link">Visitar GitHub →</a>
       </div>
     </div>
   </section>
@@ -185,9 +175,13 @@
   <section id="contato" class="footer-contact">
     <h2>Vamos trabalhar juntos?</h2>
     <p>Estou disponível para novas oportunidades no desenvolvimento Back-end.</p>
-    <a target="_blank" href="https://mail.google.com/mail/?view=cm&fs=1&to=alessandrocoran90@gmail.com"
-      class="btn btn-primary">Enviar E-mail</a>
-    <br><br>
+    <div class="contato-links">
+      <a target="_blank" rel="noopener noreferrer"
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=alessandrocoran90@gmail.com" class="btn btn-primary">Enviar
+        E-mail</a>
+      <a target="_blank" rel="noopener noreferrer" href="https://github.com/AlessandroCoranFilho123"
+        class="btn btn-outline">GitHub</a>
+    </div>
     <p class="copyright">&copy; 2026 Alessandro Coran Filho</p>
   </section>
   <script src="/javascript/script.js"></script>
