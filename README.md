@@ -1,7 +1,6 @@
-# 🌤️ Meu Portfólio
+# 💼 Portfólio — Alessandro Coran Filho
 
-Este site é o meu "cartão de visitas" digital. Ele foi desenvolvido para centralizar meus projetos, demonstrar minha evolução técnica e facilitar o contato com recrutadores e parceiros de tecnologia.
-
+**Cartão de visitas digital** – Site pessoal que centraliza meus projetos, demonstra minha evolução técnica e facilita o contato com recrutadores e parceiros de tecnologia.
 
 <div align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -10,27 +9,50 @@ Este site é o meu "cartão de visitas" digital. Ele foi desenvolvido para centr
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </div>
 
-## Link para o site
-Hospedado gratuitamente pelo Vercel, acesse pelo link que fica ao lado dos arquivos ou clicando abaixo:
+## 🔗 Acessar o site
+
+Hospedado gratuitamente na Vercel:
 
 <div align="center">
 
-[![Deployed on Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-house-omega.vercel.app/)
+**[portfolio-house-omega.vercel.app](https://portfolio-house-omega.vercel.app/)**
+
 </div>
 
-## Tecnologias e Ferramentas
+## ✨ Funcionalidades
 
-### Front-end
-* HTML
-* CSS
-* JavaScript
+- **Apresentação pessoal** – foto, bio e stack técnica na seção inicial
+- **Projetos com filtros** – cards de projetos filtráveis por front-end e back-end, com links para o site e para o repositório de cada um
+- **Habilidades técnicas** – lista das tecnologias que estudo e utilizo
+- **Seção de contato** – e-mail e GitHub
+- **Design responsivo** – adaptado para desktop, tablet e celulares
 
-## Back-end
-* Java
-* JavaFX
-* Spring Boot
+## 🛠️ Tecnologias
 
-## Banco de Dados e Versionamento
-* SQLite
-* MySQL
-* Git & GitHub
+- HTML5
+- CSS3 (variáveis customizadas, Grid, Flexbox)
+- JavaScript (filtro de projetos, sem frameworks)
+
+## 📁 Estrutura do projeto
+
+```
+Portifolio/
+├── index.html
+├── css/
+│   └── style.css
+├── javascript/
+│   └── script.js
+└── imagens/
+    ├── FotoPerfil.png
+    └── favicon.svg
+```
+
+## ▶️ Como executar localmente
+
+O site é estático e não depende de build. Basta abrir o `index.html` no navegador ou servir a pasta raiz do projeto (recomendado, pois os caminhos são absolutos):
+
+```bash
+# na raiz do projeto
+python -m http.server 8080
+# depois acesse http://localhost:8080
+```
