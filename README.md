@@ -24,7 +24,7 @@ Hospedado gratuitamente na Vercel:
 - **Apresentação pessoal** – foto, bio e stack técnica na seção inicial
 - **Projetos com filtros** – cards de projetos filtráveis por front-end e back-end, com links para o site e para o repositório de cada um
 - **Habilidades técnicas** – lista das tecnologias que estudo e utilizo
-- **Seção de contato** – e-mail e GitHub
+- **Seção de contato** – e-mail, GitHub e LinkedIn
 - **Design responsivo** – adaptado para desktop, tablet e celulares
 
 ## 🛠️ Tecnologias
