@@ -31,7 +31,7 @@ Hospedado gratuitamente na Vercel:
 
 - HTML5
 - CSS3 (variáveis customizadas, Grid, Flexbox)
-- JavaScript (filtro de projetos, sem frameworks)
+- JavaScript (filtro de projetos, menu mobile, sem frameworks)
 
 ## 📁 Estrutura do projeto
 
@@ -42,6 +42,7 @@ Portifolio/
 │   └── style.css
 ├── javascript/
 │   └── script.js
+├── vercel.json
 └── imagens/
     ├── FotoPerfil.png
     └── favicon.svg
