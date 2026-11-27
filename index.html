@@ -6,7 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
     content="Portfólio de Alessandro Coran Filho, desenvolvedor back-end em formação: projetos, habilidades técnicas e contato.">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/x-icon" href="/imagens/favicon.svg">
   <title>Portfólio Alessandro Coran Filho</title>
   <link rel="stylesheet" href="/css/style.css">
@@ -14,10 +17,21 @@
 
 <body>
 
+  <a class="skip-link" href="#inicio">Pular para o conteúdo</a>
+
   <header>
     <nav>
       <div class="logo">Alessandro.dev</div>
-      <div class="menu">
+      <button class="nav-toggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false"
+        aria-controls="menu-principal">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+      <div class="menu" id="menu-principal">
         <a href="#inicio">Início</a>
         <a href="#projetos">Projetos</a>
         <a href="#habilidades">Habilidades</a>
@@ -29,15 +43,15 @@
   <section id="inicio" class="hero">
     <div class="perfil-container">
       <div class="texto-perfil">
-        <span class="badge">Desenvolvedor Back-end</span>
         <h1>Alessandro Coran Filho</h1>
         <p class="subtitulo">
           <b> HTML | CSS | JAVASCRIPT | JAVA | SPRING BOOT | JAVAFX | GIT | GITHUB </b>
         </p>
         <p class="descricao">
-          Estudo programação há cinco anos. Comecei com <b>HTML, CSS e JavaScript</b> para
-          compreender os fundamentos e, ao mergulhar em diferentes tecnologias, conheci o
-          <b>Java</b> — que, desde então, se tornou minha principal linguagem.
+          Sou desenvolvedor back-end em formação: estudo programação há cinco anos.
+          Comecei com <b>HTML, CSS e JavaScript</b> para compreender os fundamentos e, ao
+          mergulhar em diferentes tecnologias, conheci o <b>Java</b> — que, desde então,
+          se tornou minha principal linguagem.
         </p>
         <div class="botoes-hero">
           <a href="#projetos" class="btn btn-primary">Ver Projetos</a>

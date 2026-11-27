@@ -26,8 +26,25 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
+/* Acessibilidade: atalho para pular a navegação */
+.skip-link {
+  position: absolute;
+  top: -3rem;
+  left: 1rem;
+  z-index: 2000;
+  padding: 0.5rem 1rem;
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--accent);
+  border-radius: 0.25rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
 body {
-  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-family: 'Manrope', 'Segoe UI', sans-serif;
   background-color: var(--bg-color);
   color: var(--text-primary);
   line-height: 1.6;
@@ -57,12 +74,26 @@ nav {
   color: var(--accent);
 }
 
+/* Botão do menu mobile (visível apenas em telas pequenas) */
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  cursor: pointer;
+  width: 2.75rem; /* 44px de alvo de toque */
+  height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
 .menu a {
   color: var(--text-primary);
   text-decoration: none;
-  margin-left: 20px;
+  margin-left: 1.5rem; /* 24px */
   font-size: 0.95rem;
-  transition: color 0.3s;
+  transition: color 0.2s ease;
 }
 
 .menu a:hover {
@@ -79,6 +110,7 @@ h1,
 h2,
 h3 {
   color: var(--text-primary);
+  text-wrap: balance;
 }
 
 .section-title {
@@ -110,20 +142,11 @@ h3 {
   border-radius: 50%;
   border: 4px solid var(--accent);
   object-fit: cover;
-  box-shadow: 0 0 20px rgba(88, 166, 255, 0.2);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
 }
 
 .texto-perfil {
   flex: 1;
-}
-
-.badge {
-  background-color: rgba(88, 166, 255, 0.15);
-  color: var(--accent);
-  padding: 5px 10px;
-  border-radius: 20px;
-  font-size: 0.9rem;
-  font-weight: 600;
 }
 
 .texto-perfil h1 {
@@ -150,11 +173,11 @@ h3 {
 }
 
 .btn {
-  padding: 0.8rem 1.5rem;
-  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem; /* 8px */
   text-decoration: none;
   font-weight: 600;
-  transition: all 0.3s;
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
 }
 
 .btn-primary {
@@ -180,23 +203,23 @@ h3 {
 
 .projeto-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: 1.5rem;
 }
 
 .projeto-card {
   background-color: var(--card-bg);
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 0.5rem; /* 8px */
   padding: 1.5rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  transition: transform 0.2s, border-color 0.2s;
+  transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .projeto-card:hover {
-  transform: translateY(-5px);
+  transform: translateY(-0.25rem); /* 4px */
   border-color: var(--accent);
 }
 
@@ -222,7 +245,7 @@ h3 {
 .tags li {
   font-size: 0.8rem;
   background-color: rgba(255, 255, 255, 0.05);
-  padding: 2px 8px;
+  padding: 4px 8px;
   border-radius: 4px;
   color: var(--text-secondary);
 }
@@ -248,7 +271,7 @@ h3 {
   background: var(--card-bg);
   border: 1px solid var(--border);
   padding: 0.5rem 1rem;
-  border-radius: 6px;
+  border-radius: 0.5rem; /* 8px */
   color: var(--text-primary);
 }
 
@@ -301,15 +324,32 @@ h3 {
     font-size: 2.2rem;
   }
 
-  nav {
-    flex-direction: column;
-    gap: 10px;
+  .nav-toggle {
+    display: flex;
   }
 
   .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    background-color: rgba(13, 17, 23, 0.97);
+    border-bottom: 1px solid var(--border);
+    padding: 0.5rem 0;
+  }
+
+  .menu.aberto {
     display: flex;
-    gap: 10px;
-    font-size: 0.8rem;
+  }
+
+  .menu a {
+    display: block;
+    margin-left: 0;
+    padding: 1rem 1.5rem; /* alvo de toque ≥44px */
+    text-align: center;
   }
 }
 
@@ -324,10 +364,10 @@ h3 {
   background: var(--card-bg);
   border: 1px solid var(--border);
   color: var(--text-secondary);
-  padding: 0.5rem 1.2rem;
+  padding: 0.5rem 1.25rem;
   border-radius: 20px;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: border-color 0.3s ease, color 0.3s ease, background-color 0.3s ease;
 }
 
 .filter-btn:hover,
@@ -341,6 +381,16 @@ h3 {
   display: none;
 }
 
-.projeto-card {
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+/* Movimento reduzido: desliga transições e rolagem suave */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
 }
