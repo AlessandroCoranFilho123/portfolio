@@ -1,4 +1,4 @@
-# 💼 Portfólio — Alessandro Coran Filho
+# Portfólio — Alessandro Coran Filho
 
 **Cartão de visitas digital** – Site pessoal que centraliza meus projetos, demonstra minha evolução técnica e facilita o contato com recrutadores e parceiros de tecnologia.
 
@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </div>
 
-## 🔗 Acessar o site
+## Acessar o site
 
 Hospedado gratuitamente na Vercel:
 
@@ -19,7 +19,7 @@ Hospedado gratuitamente na Vercel:
 
 </div>
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **Apresentação pessoal** – foto, bio e stack técnica na seção inicial
 - **Projetos com filtros** – cards de projetos filtráveis por front-end e back-end, com links para o site e para o repositório de cada um
@@ -27,13 +27,13 @@ Hospedado gratuitamente na Vercel:
 - **Seção de contato** – e-mail, GitHub e LinkedIn
 - **Design responsivo** – adaptado para desktop, tablet e celulares
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - HTML5
 - CSS3 (variáveis customizadas, Grid, Flexbox)
 - JavaScript (filtro de projetos, menu mobile, sem frameworks)
 
-## 📁 Estrutura do projeto
+## Estrutura do projeto
 
 ```
 Portifolio/
@@ -48,7 +48,7 @@ Portifolio/
     └── favicon.svg
 ```
 
-## ▶️ Como executar localmente
+## Como executar localmente
 
 O site é estático e não depende de build. Basta abrir o `index.html` no navegador ou servir a pasta raiz do projeto (recomendado, pois os caminhos são absolutos):
 
