@@ -277,9 +277,9 @@ h3 {
 
 .certificados-intro {
   color: var(--text-secondary);
-  max-width: 600px;
   margin-bottom: 2rem;
   font-size: 0.95rem;
+  text-wrap: balance;
 }
 
 .certificados-grid {
@@ -326,6 +326,95 @@ h3 {
   color: var(--text-secondary);
   font-size: 0.9rem;
   margin: 0;
+}
+
+/* ── Lightbox de certificados ─────────────────────────────────── */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.9);
+  z-index: 2000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.lightbox.aberto {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 90vw;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 32px rgba(0, 0, 0, 0.6);
+}
+
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+  position: absolute;
+  top: 50%;
+  width: 3rem;
+  height: 3rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--text-primary);
+  font-size: 2rem;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lightbox-close {
+  top: 1.5rem;
+  right: 1.5rem;
+  transform: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 1.75rem;
+}
+
+.lightbox-prev {
+  left: 1rem;
+  transform: translatey(-50%);
+}
+
+.lightbox-next {
+  right: 1rem;
+  transform: translatey(-50%);
+}
+
+.lightbox-close:hover,
+.lightbox-prev:hover,
+.lightbox-next:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.lightbox:not(.aberto) .lightbox-close,
+.lightbox:not(.aberto) .lightbox-prev,
+.lightbox:not(.aberto) .lightbox-next {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .lightbox-close,
+  .lightbox-prev,
+  .lightbox-next {
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.5rem;
+  }
+  .lightbox-close {
+    width: 2.25rem;
+    height: 2.25rem;
+    font-size: 1.25rem;
+  }
 }
 
 .footer-contact {

@@ -1,6 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   initMobileMenu();
   initFilters();
+  initLightbox();
 });
 
 /* ── Menu de navegação mobile ─────────────────────────────────── */
@@ -85,4 +86,74 @@ function initFilters() {
   if (inicial && categorias.includes(inicial) && inicial !== "todos") {
     applyFilter(inicial, false);
   }
+}
+
+/* ── Lightbox de certificados ─────────────────────────────────── */
+function initLightbox() {
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  const btnClose = document.querySelector(".lightbox-close");
+  const btnPrev = document.querySelector(".lightbox-prev");
+  const btnNext = document.querySelector(".lightbox-next");
+
+  if (!lightbox || !lightboxImg || !btnClose || !btnPrev || !btnNext) return;
+
+  const imagens = Array.from(document.querySelectorAll(".certificado-img"));
+  let indiceAtual = 0;
+
+  function abrir(indice) {
+    if (indice < 0 || indice >= imagens.length) return;
+    indiceAtual = indice;
+    const img = imagens[indice];
+    lightboxImg.src = img.getAttribute("src");
+    lightboxImg.alt = img.getAttribute("alt");
+    lightbox.classList.add("aberto");
+    lightbox.setAttribute("aria-hidden", "false");
+    btnClose.focus();
+    document.body.style.overflow = "hidden";
+  }
+
+  function fechar() {
+    lightbox.classList.remove("aberto");
+    lightbox.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  function irPara(direcao) {
+    let prox = indiceAtual + direcao;
+    if (prox < 0) prox = imagens.length - 1;
+    if (prox >= imagens.length) prox = 0;
+    abrir(prox);
+  }
+
+  imagens.forEach((img, i) => {
+    img.addEventListener("click", () => abrir(i));
+    img.style.cursor = "pointer";
+    img.setAttribute("tabindex", "0");
+    img.setAttribute("role", "button");
+    img.setAttribute("aria-label", img.getAttribute("alt") || "Certificado");
+    img.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        abrir(i);
+      }
+    });
+  });
+
+  btnClose.addEventListener("click", fechar);
+
+  btnPrev.addEventListener("click", () => irPara(-1));
+  btnNext.addEventListener("click", () => irPara(1));
+
+  // Fecha ao clicar no backdrop (fora da imagem e dos botões)
+  lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox) fechar();
+  });
+
+  // Fecha com ESC
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && lightbox.classList.contains("aberto")) {
+      fechar();
+    }
+  });
 }
