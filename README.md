@@ -57,7 +57,7 @@ Portifolio/
     │   ├── github.svg
     │   ├── html5.svg
     │   ├── java.svg
-    │   ├── mysql.svg
+
     │   ├── spring.svg
     │   └── sqlite.svg
     └── certificados/

@@ -620,9 +620,10 @@ h3 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
   gap: 1rem;
-  /* teto para os quadrados continuarem no tamanho elogiado (~136px)
-     mesmo com a seção mais larga */
-  max-width: 1200px;
+  /* teto para os quadrados continuarem no tamanho elogiado (136px)
+     mesmo com a seção mais larga: 7 itens × 136px + 6 gaps × 16px.
+     Ajuste o "7" ao adicionar ou remover habilidades */
+  max-width: calc(7 * 8.5rem + 6 * 1rem);
 }
 
 .skill-item {
