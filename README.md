@@ -25,15 +25,18 @@ Hospedado gratuitamente na Vercel:
 - **Projetos com filtros** – cards de projetos filtráveis por front-end e back-end (projetos full stack aparecem nos dois filtros), com links para o site e para o repositório de cada um
 - **Habilidades técnicas** – ícones das tecnologias que estudo e utilizo
 - **Tema claro e escuro** – alternância no cabeçalho com preferência salva no navegador (padrão: grafite escuro)
+- **Textura e profundidade** – grain sutil e vignette em ambos os temas, evitando telas lisas de duas cores
+- **Layout amplo** – conteúdo aproveita melhor a largura da página em monitores grandes, com gutters fluidos
 - **Certificados** – certificados e comprovantes de participação em cursos, palestras e eventos técnicos
 - **Seção de contato** – e-mail, GitHub e LinkedIn
 - **Design responsivo** – adaptado para desktop, tablet e celulares
+- **Animações de entrada** – elementos surgem suavemente ao rolar (respeitam `prefers-reduced-motion`)
 
 ## Tecnologias
 
 - HTML5
 - CSS3 (variáveis customizadas, Grid, Flexbox)
-- JavaScript (filtro de projetos, menu mobile, sem frameworks)
+- JavaScript (tema, filtro de projetos, menu mobile, animações de entrada, sem frameworks)
 
 ## Estrutura do projeto
 

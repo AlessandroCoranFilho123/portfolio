@@ -29,7 +29,7 @@
 
   <header>
     <nav>
-      <div class="logo">Alessandro.dev</div>
+      <div class="logo">Alessandro<span>.dev</span></div>
       <div class="nav-direita">
         <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema claro">
           <svg class="icon-sol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -66,6 +66,8 @@
   <section id="inicio" class="hero">
     <div class="perfil-container">
       <div class="texto-perfil">
+        <span class="badge-status"><span class="badge-dot" aria-hidden="true"></span>Disponível para novas
+          oportunidades</span>
         <h1>Alessandro Coran Filho</h1>
         <p class="subtitulo">
           <b> HTML | CSS | JAVA | SPRING BOOT | JAVAFX | GIT | GITHUB </b>
@@ -82,14 +84,19 @@
         </div>
       </div>
       <div class="img-container">
-        <img class="perfil" src="/imagens/FotoPerfil.png" alt="Foto de perfil de Alessandro Coran Filho" width="300"
-          height="300">
+        <img class="perfil" src="/imagens/FotoPerfil.png" alt="Foto de perfil de Alessandro Coran Filho" width="320"
+          height="320">
       </div>
     </div>
   </section>
 
   <section id="projetos">
-    <h2 class="section-title">Projetos</h2>
+    <div class="section-head">
+      <span class="section-kicker">01 · Trabalho</span>
+      <h2 class="section-title">Projetos</h2>
+      <p class="section-sub">Projetos de front-end, back-end e full stack — de páginas responsivas a APIs e
+        aplicações desktop.</p>
+    </div>
 
     <div class="filtros-container">
       <button class="filter-btn active" data-filter="todos" aria-pressed="true">Todos</button>
@@ -267,7 +274,11 @@
   </section>
 
   <section id="habilidades">
-    <h2 class="section-title">Habilidades Técnicas</h2>
+    <div class="section-head">
+      <span class="section-kicker">02 · Stack</span>
+      <h2 class="section-title">Habilidades Técnicas</h2>
+      <p class="section-sub">Tecnologias que estudo e aplico nos projetos do portfólio.</p>
+    </div>
     <div class="skills-grid">
       <span class="skill-item" title="Java"><img src="/imagens/icons/java.svg" alt="Java" width="48" height="48" loading="lazy"></span>
       <span class="skill-item" title="Spring Boot"><img src="/imagens/icons/spring.svg" alt="Spring Boot" width="48" height="48" loading="lazy"></span>
@@ -281,10 +292,11 @@
   </section>
 
   <section id="certificados">
-    <h2 class="section-title">Certificados</h2>
-    <p class="certificados-intro">
-      Certificados e comprovantes de participação em cursos, palestras e eventos técnicos.
-    </p>
+    <div class="section-head">
+      <span class="section-kicker">03 · Aprendizado</span>
+      <h2 class="section-title">Certificados</h2>
+      <p class="section-sub">Certificados e comprovantes de participação em cursos, palestras e eventos técnicos.</p>
+    </div>
     <div class="certificados-grid">
       <div class="certificado-card">
         <img src="/imagens/certificados/certificado-gdg-cloud-connect.png" alt="GDG Google — Cloud Connect"
@@ -373,8 +385,11 @@
   </div>
 
   <section id="contato" class="footer-contact">
-    <h2>Vamos trabalhar juntos?</h2>
-    <p>Estou disponível para novas oportunidades no desenvolvimento Back-end.</p>
+    <div class="section-head head-center">
+      <span class="section-kicker">04 · Contato</span>
+      <h2 class="section-title">Vamos trabalhar juntos?</h2>
+      <p class="section-sub">Estou disponível para novas oportunidades no desenvolvimento Back-end.</p>
+    </div>
     <div class="contato-links">
       <a target="_blank" rel="noopener noreferrer"
         href="https://mail.google.com/mail/?view=cm&fs=1&to=alessandrocoran90@gmail.com" class="btn btn-primary">Enviar
