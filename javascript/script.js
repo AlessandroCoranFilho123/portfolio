@@ -1,8 +1,46 @@
 document.addEventListener("DOMContentLoaded", () => {
+  initTheme();
   initMobileMenu();
   initFilters();
   initLightbox();
 });
+
+/* ── Tema claro/escuro ─────────────────────────────────────────── */
+function initTheme() {
+  const root = document.documentElement;
+  const botao = document.querySelector(".theme-toggle");
+  const metaCor = document.querySelector('meta[name="theme-color"]');
+
+  function aplicar(tema) {
+    root.setAttribute("data-theme", tema);
+    if (metaCor) metaCor.setAttribute("content", tema === "light" ? "#ffffff" : "#0a0a0a");
+    if (botao) {
+      botao.setAttribute("aria-label", tema === "light" ? "Ativar tema escuro" : "Ativar tema claro");
+    }
+  }
+
+  // Padrão: grafite escuro; respeita a preferência salva no navegador
+  let salvo = "dark";
+  try {
+    salvo = localStorage.getItem("theme") || "dark";
+  } catch (e) {
+    /* localStorage indisponível: segue com o padrão */
+  }
+  aplicar(salvo);
+
+  if (botao) {
+    botao.addEventListener("click", () => {
+      const atual = root.getAttribute("data-theme") === "light" ? "light" : "dark";
+      const novo = atual === "light" ? "dark" : "light";
+      aplicar(novo);
+      try {
+        localStorage.setItem("theme", novo);
+      } catch (e) {
+        /* sem persistência: alterna só nesta sessão */
+      }
+    });
+  }
+}
 
 /* ── Menu de navegação mobile ─────────────────────────────────── */
 function initMobileMenu() {

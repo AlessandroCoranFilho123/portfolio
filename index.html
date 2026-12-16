@@ -6,7 +6,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
     content="Portfólio de Alessandro Coran Filho, desenvolvedor back-end em formação: projetos, habilidades técnicas e contato.">
-  <meta name="theme-color" content="#0d1117">
+  <meta name="theme-color" content="#0a0a0a">
+  <script>
+    // Aplica o tema salvo antes da primeira paint (evita flash); padrão: grafite escuro
+    (function () {
+      var tema = "dark";
+      try { tema = localStorage.getItem("theme") || "dark"; } catch (e) { }
+      document.documentElement.setAttribute("data-theme", tema);
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
@@ -22,21 +30,35 @@
   <header>
     <nav>
       <div class="logo">Alessandro.dev</div>
-      <button class="nav-toggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false"
-        aria-controls="menu-principal">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-          stroke-linecap="round" aria-hidden="true">
-          <line x1="3" y1="6" x2="21" y2="6" />
-          <line x1="3" y1="12" x2="21" y2="12" />
-          <line x1="3" y1="18" x2="21" y2="18" />
-        </svg>
-      </button>
-      <div class="menu" id="menu-principal">
-        <a href="#inicio">Início</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#certificados">Certificados</a>
-        <a href="#contato">Contato</a>
+      <div class="nav-direita">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema claro">
+          <svg class="icon-sol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+          <svg class="icon-lua" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false"
+          aria-controls="menu-principal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+        <div class="menu" id="menu-principal">
+          <a href="#inicio">Início</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#certificados">Certificados</a>
+          <a href="#contato">Contato</a>
+        </div>
       </div>
     </nav>
   </header>
@@ -248,7 +270,6 @@
     <h2 class="section-title">Habilidades Técnicas</h2>
     <div class="skills-grid">
       <span class="skill-item" title="Java"><img src="/imagens/icons/java.svg" alt="Java" width="48" height="48" loading="lazy"></span>
-      <span class="skill-item" title="JavaFX"><img src="/imagens/icons/javafx.png" alt="JavaFX" width="48" height="48" loading="lazy"></span>
       <span class="skill-item" title="Spring Boot"><img src="/imagens/icons/spring.svg" alt="Spring Boot" width="48" height="48" loading="lazy"></span>
       <span class="skill-item" title="SQLite"><img src="/imagens/icons/sqlite.svg" alt="SQLite" width="48" height="48" loading="lazy"></span>
       <span class="skill-item" title="MySQL"><img src="/imagens/icons/mysql.svg" alt="MySQL" width="48" height="48" loading="lazy"></span>
