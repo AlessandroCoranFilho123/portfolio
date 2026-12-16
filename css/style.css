@@ -214,8 +214,13 @@ h3 {
   padding: 1.5rem;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+/* O conteúdo absorve a altura extra do card: os links ficam sempre
+   colados no rodapé, alinhados entre cards da mesma linha */
+.card-content {
+  flex: 1;
 }
 
 .projeto-card:hover {
@@ -261,6 +266,11 @@ h3 {
   text-decoration: underline;
 }
 
+/* Espaço consistente entre "Visitar Site" e "Visitar GitHub" */
+.card-link + .card-link {
+  margin-top: 0.5rem;
+}
+
 .skills-grid {
   display: flex;
   flex-wrap: wrap;
@@ -270,9 +280,24 @@ h3 {
 .skill-item {
   background: var(--card-bg);
   border: 1px solid var(--border);
-  padding: 0.5rem 1rem;
-  border-radius: 0.5rem; /* 8px */
-  color: var(--text-primary);
+  border-radius: 0.75rem; /* 12px */
+  width: 4.5rem; /* 72px */
+  height: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.skill-item:hover {
+  border-color: var(--accent);
+  transform: translateY(-0.125rem); /* 2px */
+}
+
+.skill-item img {
+  width: 3rem; /* 48px */
+  height: 3rem;
+  object-fit: contain;
 }
 
 .certificados-intro {

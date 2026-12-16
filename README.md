@@ -23,7 +23,7 @@ Hospedado gratuitamente na Vercel:
 
 - **Apresentação pessoal** – foto, bio e stack técnica na seção inicial
 - **Projetos com filtros** – cards de projetos filtráveis por front-end e back-end (projetos full stack aparecem nos dois filtros), com links para o site e para o repositório de cada um
-- **Habilidades técnicas** – lista das tecnologias que estudo e utilizo
+- **Habilidades técnicas** – ícones das tecnologias que estudo e utilizo
 - **Certificados** – certificados e comprovantes de participação em cursos, palestras e eventos técnicos
 - **Seção de contato** – e-mail, GitHub e LinkedIn
 - **Design responsivo** – adaptado para desktop, tablet e celulares
@@ -47,6 +47,16 @@ Portifolio/
 └── imagens/
     ├── FotoPerfil.png
     ├── favicon.svg
+    ├── icons/
+    │   ├── css3.svg
+    │   ├── git.svg
+    │   ├── github.svg
+    │   ├── html5.svg
+    │   ├── java.svg
+    │   ├── javafx.png
+    │   ├── mysql.svg
+    │   ├── spring.svg
+    │   └── sqlite.svg
     └── certificados/
         ├── certificado-blueplex-redes.png
         ├── certificado-claude-code.png
