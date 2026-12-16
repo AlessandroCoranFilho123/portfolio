@@ -60,9 +60,11 @@ function initFilters() {
     });
 
     cards.forEach((card) => {
+      // data-category pode listar várias categorias (ex.: "frontend backend" para full stack)
+      const categoriasCard = (card.getAttribute("data-category") || "").split(/\s+/);
       card.classList.toggle(
         "hidden",
-        category !== "todos" && card.getAttribute("data-category") !== category
+        category !== "todos" && !categoriasCard.includes(category)
       );
     });
 

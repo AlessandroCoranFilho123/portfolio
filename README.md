@@ -22,7 +22,7 @@ Hospedado gratuitamente na Vercel:
 ## Funcionalidades
 
 - **Apresentação pessoal** – foto, bio e stack técnica na seção inicial
-- **Projetos com filtros** – cards de projetos filtráveis por front-end e back-end, com links para o site e para o repositório de cada um
+- **Projetos com filtros** – cards de projetos filtráveis por front-end e back-end (projetos full stack aparecem nos dois filtros), com links para o site e para o repositório de cada um
 - **Habilidades técnicas** – lista das tecnologias que estudo e utilizo
 - **Certificados** – certificados e comprovantes de participação em cursos, palestras e eventos técnicos
 - **Seção de contato** – e-mail, GitHub e LinkedIn
@@ -54,7 +54,8 @@ Portifolio/
         ├── certificado-gdg-cloud-connect.png
         ├── certificado-ia-bradesco.png
         ├── certificado-palestra-fatec-mercado.png
-        └── certificado-palestra-nao-e-bug.png
+        ├── certificado-palestra-nao-e-bug.png
+        └── certificado-vertex-ai-prompt-design.png
 ```
 
 ## Como executar localmente
