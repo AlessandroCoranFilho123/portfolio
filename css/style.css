@@ -465,7 +465,7 @@ h3 {
   align-items: center;
   justify-content: center;
   padding: 0.8rem 1.6rem;
-  border-radius: 0.625rem;
+  border-radius: 0.5rem;
   text-decoration: none;
   font-weight: 600;
   font-size: 0.95rem;
@@ -548,7 +548,7 @@ h3 {
   gap: 1.5rem 1rem;
   background-color: var(--card-bg);
   border: 1px solid var(--border);
-  border-radius: 0.75rem; /* 12px */
+  border-radius: 0.5rem;
   padding: 1.5rem;
   box-shadow: var(--shadow-card);
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
@@ -629,7 +629,7 @@ h3 {
 .skill-item {
   background: var(--card-bg);
   border: 1px solid var(--border);
-  border-radius: 0.75rem; /* 12px */
+  border-radius: 0.5rem;
   aspect-ratio: 1 / 1;
   display: flex;
   align-items: center;
@@ -660,7 +660,7 @@ h3 {
 .certificado-card {
   background-color: var(--card-bg);
   border: 1px solid var(--border);
-  border-radius: 0.75rem;
+  border-radius: 0.5rem;
   overflow: hidden;
   display: flex;
   flex-direction: column;
