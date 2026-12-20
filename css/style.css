@@ -25,7 +25,6 @@
   --shadow-avatar: 0 24px 60px rgba(0, 0, 0, 0.45);
   --noise-opacity: 0.05;
   --vignette: rgba(0, 0, 0, 0.45);
-  --glow: rgba(255, 255, 255, 0.05);
 
   /* Grain SVG (feTurbulence) — evita tela lisa de duas cores */
   --noise-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
@@ -57,7 +56,6 @@
   --shadow-avatar: 0 24px 60px rgba(23, 23, 23, 0.14);
   --noise-opacity: 0.06;
   --vignette: rgba(68, 64, 60, 0.11);
-  --glow: rgba(255, 255, 255, 0.75);
 }
 
 /* ═══════════════════════════════════════════════════════════════
@@ -108,7 +106,7 @@ body {
   background: var(--text-muted);
 }
 
-/* Textura de fundo: grain + vinheta + brilho no topo, em ambos os temas.
+/* Textura de fundo: grain + vinheta, em ambos os temas.
    Camadas fixas por cima do conteúdo, sem interferir em cliques. */
 body::before,
 body::after {
@@ -126,9 +124,7 @@ body::before {
 }
 
 body::after {
-  background-image:
-    radial-gradient(90% 55% at 50% -5%, var(--glow) 0%, transparent 60%),
-    radial-gradient(130% 115% at 50% 40%, transparent 55%, var(--vignette) 100%);
+  background-image: radial-gradient(130% 115% at 50% 40%, transparent 55%, var(--vignette) 100%);
 }
 
 /* Acessibilidade: indicador de foco visível para navegação por teclado */
@@ -294,28 +290,9 @@ h3 {
   letter-spacing: -0.02em;
 }
 
-/* Cabeçalho de seção: kicker numerado + título + subtítulo */
+/* Cabeçalho de seção */
 .section-head {
   margin-bottom: 2.75rem;
-}
-
-.section-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--text-secondary);
-  margin-bottom: 1.1rem;
-}
-
-.section-kicker::before {
-  content: "";
-  width: 2rem;
-  height: 1px;
-  background: var(--border-strong);
 }
 
 .section-title {
@@ -768,25 +745,6 @@ h3 {
   margin-top: 3rem;
   font-size: 0.8rem;
   color: var(--text-muted);
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   Animação de entrada ao rolar (ativada via JS; respeita
-   prefers-reduced-motion)
-   ═══════════════════════════════════════════════════════════════ */
-@media (prefers-reduced-motion: no-preference) {
-  /*usa "translate" (propriedade própria) para não conflitar com o
-    transform dos hovers nos cards revelados */
-  .reveal-ativo .reveal {
-    opacity: 0;
-    translate: 0 18px;
-    transition: opacity 0.55s ease, translate 0.55s ease;
-  }
-
-  .reveal-ativo .reveal.visivel {
-    opacity: 1;
-    translate: none;
-  }
 }
 
 /* ═══════════════════════════════════════════════════════════════

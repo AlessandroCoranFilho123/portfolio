@@ -3,7 +3,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initMobileMenu();
   initFilters();
   initLightbox();
-  initReveal();
 });
 
 /* ── Tema claro/escuro ─────────────────────────────────────────── */
@@ -41,32 +40,6 @@ function initTheme() {
       }
     });
   }
-}
-
-/* ── Animação de entrada ao rolar ─────────────────────────────── */
-function initReveal() {
-  const alvos = document.querySelectorAll(".section-head, .skill-item, .certificado-card");
-  if (!alvos.length) return;
-
-  // Sem animações quando o usuário pede movimento reduzido
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-  // Só esconde o conteúdo quando há JS ativo (classe no <html>)
-  document.documentElement.classList.add("reveal-ativo");
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visivel");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
-
-  alvos.forEach((el) => {
-    el.classList.add("reveal");
-    observer.observe(el);
-  });
 }
 
 /* ── Menu de navegação mobile ─────────────────────────────────── */
