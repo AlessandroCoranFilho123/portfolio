@@ -86,7 +86,7 @@ function initMobileMenu() {
 function initFilters() {
   const filters = document.querySelectorAll(".filter-btn");
   const cards = document.querySelectorAll(".projeto-card");
-  const categorias = ["todos", "frontend", "backend"];
+  const categorias = ["todos", "frontend", "backend", "aplicativos"];
 
   if (!filters.length || !cards.length) return;
 
