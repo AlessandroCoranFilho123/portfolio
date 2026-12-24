@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-  <img src="imagens/screenshot.png" alt="Captura de tela do portfólio" width="800" />
+  <img src="imagens/captura-tela.png" alt="Captura de tela do portfólio" width="800" />
 </div>
 
 ## Acessar o site
@@ -55,7 +55,7 @@ Portifolio/
 └── imagens/
     ├── FotoPerfil.png
     ├── favicon.svg
-    ├── screenshot.png
+    ├── captura-tela.png
     ├── icons/
     │   ├── css3.svg
     │   ├── git.svg
