@@ -9,6 +9,10 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </div>
 
+<div align="center">
+  <img src="imagens/screenshot.png" alt="Captura de tela do portfólio" width="800" />
+</div>
+
 ## Acessar o site
 
 Hospedado gratuitamente na Vercel:
@@ -51,6 +55,7 @@ Portifolio/
 └── imagens/
     ├── FotoPerfil.png
     ├── favicon.svg
+    ├── screenshot.png
     ├── icons/
     │   ├── css3.svg
     │   ├── git.svg
